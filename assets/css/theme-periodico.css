@@ -1,0 +1,287 @@
+/* Sin Fronteras · design "periodico" */
+html[data-theme="periodico"]{
+  --night:#f2eee4;--ink:#f2eee4;--ol-9:#fbf8f1;--ol-8:#e9e3d5;--ol-7:#d3ccbc;--ol-6:#a59e8e;
+  --olive:#b8111f;--khaki:#8a8577;--sage:#66625a;
+  --gold:#161616;--gold-2:#3a3a3a;--gold-3:#b8111f;
+  --cream:#161616;--paper:#f8f5ee;--paper-2:#e9e3d5;--manila:#ddd6c6;--paper-ink:#161616;
+  --brown:#7a1a12;--red:#b8111f;--red-2:#d61f2c;
+  --shade:#161616;--case:#f2eee4;--sky:#161616;--topo:#161616;
+  --topo-a:.16;--topo-b:.055;--topo-w:1.1;
+  --rainbow:linear-gradient(90deg,#b8111f,#b8111f);
+  --line:rgb(22 22 22 / .2);
+  --menu-glow:#e9e3d5;--hero-glow-a:#f2eee4;--hero-glow-b:#f2eee4;
+  --sheet:#fffdf8;--sheet-2:#fffdf8;--tab-ink:#f2eee4;--map-dots:#cdc6b6;--map-hot:#948d80;--screen-bg:#161616;
+  --board:#161616;--flap-a:#272727;--flap-b:#1e1e1e;--flap-line:#0a0a0a;
+  --f-display:"Playfair Display",Georgia,"Times New Roman",serif;
+  --f-serif:"Playfair Display",Georgia,"Times New Roman",serif;
+  --f-sans:"Newsreader",Georgia,"Times New Roman",serif;
+  --f-mono:"Inter",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --f-mast:"UnifrakturMaguntia","Old English Text MT",Georgia,serif;
+--gold-rgb:22 22 22;--cream-rgb:22 22 22;--paper-ink-rgb:22 22 22;--ink-rgb:242 238 228;--night-rgb:242 238 228;--sage-rgb:102 98 90;--brown-rgb:122 26 18;--olive-rgb:184 17 31;--shade-rgb:22 22 22;--case-rgb:242 238 228;--sky-rgb:22 22 22;--topo-rgb:22 22 22;}
+/* El Periódico: a broadsheet front page. Newsprint, black ink and one red. */
+@font-face{font-family:"UnifrakturMaguntia";src:url(../fonts/unifrakturmaguntia-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Playfair Display";src:url(../fonts/playfair-display-latin-900-normal.woff2) format("woff2");font-weight:900;font-display:swap}
+@font-face{font-family:"Playfair Display";src:url(../fonts/playfair-display-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Playfair Display";src:url(../fonts/playfair-display-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Newsreader";src:url(../fonts/newsreader-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Newsreader";src:url(../fonts/newsreader-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Newsreader";src:url(../fonts/newsreader-latin-600-normal.woff2) format("woff2");font-weight:500 800;font-display:swap}
+
+/* inverse (black) and red blocks re-use every rule of the page by swapping the colour tokens */
+html[data-theme="periodico"] .screen,html[data-theme="periodico"] .footer,html[data-theme="periodico"] .chap--night .chap__card,html[data-theme="periodico"] .chap--gold .chap__card{
+  --night:#161616;--night-rgb:22 22 22;--ink:#161616;--ink-rgb:22 22 22;--ol-9:#202020;--ol-8:#2b2b2b;--ol-7:#3c3c3c;--ol-6:#565656;
+  --cream:#f2eee4;--cream-rgb:242 238 228;--gold:#f2eee4;--gold-rgb:242 238 228;--gold-2:#ddd7c9;--sage:#aaa498;--sage-rgb:170 164 152;
+  --line:rgb(242 238 228 / .16);color:var(--cream)}
+html[data-theme="periodico"] .support,html[data-theme="periodico"] .chap--olive .chap__card{
+  --cream:#fff;--cream-rgb:255 255 255;--gold:#fff;--gold-rgb:255 255 255;--gold-2:#fff;--ink:#b8111f;--ink-rgb:184 17 31;
+  --sage:#ffd9d9;--sage-rgb:255 217 217;--olive:#b8111f;--line:rgb(255 255 255 / .28);color:#fff}
+html[data-theme="periodico"] .ticket{--gold:#161616;--gold-rgb:22 22 22;--ink:#f2eee4;--ink-rgb:242 238 228;--cream:#161616;--cream-rgb:22 22 22;--line:rgb(22 22 22 / .2)}
+
+/* type */
+html[data-theme="periodico"] body{font-size:17.5px}
+html[data-theme="periodico"] body::after{opacity:.075}
+html[data-theme="periodico"] ::selection{background:var(--red);color:#fff}
+html[data-theme="periodico"] .h-display{font-weight:900;text-transform:none;letter-spacing:-.022em;line-height:.98;font-size:clamp(40px,5.5vw,86px)}
+html[data-theme="periodico"] .label{font-weight:700;letter-spacing:.2em;color:var(--red)}
+html[data-theme="periodico"] .label b{border-radius:2px}
+html[data-theme="periodico"] .label::after{border-top-style:solid;opacity:.4}
+html[data-theme="periodico"] .lede{font-size:clamp(18px,1.45vw,21.5px)}
+html[data-theme="periodico"] .btn{border-radius:2px;font-family:var(--f-mono);font-size:15px;letter-spacing:.02em;--hover:var(--red)}
+html[data-theme="periodico"] .btn:hover{box-shadow:none;color:#fff;border-color:var(--red)}
+html[data-theme="periodico"] .btn--line{border-color:rgb(var(--cream-rgb) / .5)}
+html[data-theme="periodico"] .btn--inkline{border-color:rgb(22 22 22 / .5)}
+html[data-theme="periodico"] .stamp{font-family:var(--f-mono);font-weight:700;border-radius:2px;letter-spacing:.08em}
+
+/* nav: the nameplate */
+html[data-theme="periodico"] .nav.is-solid{background:rgb(242 238 228 / .95);border-bottom:3px double var(--paper-ink);-webkit-backdrop-filter:none;backdrop-filter:none}
+html[data-theme="periodico"] .brand img{filter:grayscale(1) contrast(1.08);box-shadow:0 0 0 2px var(--night),0 0 0 3.5px var(--paper-ink)}
+html[data-theme="periodico"] .brand__big{font-family:var(--f-mast);text-transform:none;font-size:28px;letter-spacing:0;color:var(--paper-ink);margin-top:1px}
+html[data-theme="periodico"] .brand__small{color:var(--red)}
+html[data-theme="periodico"] .nav__links a{font-family:var(--f-mono);font-size:14px;color:rgb(22 22 22 / .78)}
+html[data-theme="periodico"] .nav__links a:hover{background:rgb(22 22 22 / .06)}
+html[data-theme="periodico"] .nav__links a.is-active{color:var(--red)}
+html[data-theme="periodico"] .nav__links a.is-active::after{background:var(--red)}
+html[data-theme="periodico"] .lang,html[data-theme="periodico"] .dz-btn,html[data-theme="periodico"] .burger{border-color:rgb(22 22 22 / .4);border-radius:2px}
+html[data-theme="periodico"] .lang button{border-radius:1px}
+html[data-theme="periodico"] .dz-btn:hover{color:var(--red);border-color:var(--red);background:rgb(184 17 31 / .06)}
+html[data-theme="periodico"] .menu ol a{font-weight:900;text-transform:none;letter-spacing:-.025em;font-size:clamp(34px,9vw,58px)}
+html[data-theme="periodico"] .menu li{border-bottom:1px solid rgb(22 22 22 / .22)}
+html[data-theme="periodico"] .menu ol a small{color:var(--red)}
+html[data-theme="periodico"] .menu__dz,html[data-theme="periodico"] .menu__soc a{border-radius:2px}
+html[data-theme="periodico"] .menu__dz > .ico{border-radius:2px;background:var(--red);color:#fff}
+
+/* hero: the front page */
+html[data-theme="periodico"] .hero{background:var(--night)}
+html[data-theme="periodico"] .hero__vignette{display:none}
+html[data-theme="periodico"] .hero__border .bl{stroke:var(--red);opacity:.45}
+html[data-theme="periodico"] .hero__border text{fill:var(--paper-ink);opacity:.55}
+html[data-theme="periodico"] .hero__meta{color:var(--paper-ink);padding:9px 0;width:fit-content;min-width:min(100%,520px);border-top:1px solid var(--paper-ink);border-bottom:3px double var(--paper-ink);font-weight:700;letter-spacing:.14em}
+html[data-theme="periodico"] .hero__meta span:first-child::before{background:var(--red);box-shadow:0 0 0 4px rgb(184 17 31 / .18)}
+html[data-theme="periodico"] .eyebrow{color:var(--red);font-family:var(--f-mono);letter-spacing:.36em}
+html[data-theme="periodico"] .hero__title{font-weight:900;text-transform:none;font-size:clamp(64px,min(10vw,17vh),166px);line-height:.92;letter-spacing:-.035em;color:var(--paper-ink)}
+html[data-theme="periodico"] .hero__title .hollow{color:var(--red);-webkit-text-stroke:0;font-style:italic;font-weight:400;letter-spacing:-.02em}
+html[data-theme="periodico"] .hero__lead{font-size:clamp(18px,1.5vw,22px)}
+html[data-theme="periodico"] .strap{background:linear-gradient(90deg,#1b1b1b,#2e2e2e 48%,#1b1b1b)}
+html[data-theme="periodico"] .strap::before,html[data-theme="periodico"] .strap::after{background:repeating-linear-gradient(transparent 0 6px,rgb(242 238 228 / .5) 6px 10px)}
+html[data-theme="periodico"] .strap span{color:rgb(242 238 228 / .9)}
+html[data-theme="periodico"] .idcard{background:#fffdf8;color:var(--paper-ink);border-radius:6px;box-shadow:0 30px 60px -28px rgba(0,0,0,.45),0 0 0 1.5px var(--paper-ink)}
+html[data-theme="periodico"] .idcard::before{background:repeating-linear-gradient(0deg,transparent 0 3px,rgb(22 22 22 / .035) 3px 4px)}
+html[data-theme="periodico"] .idcard__slot{background:#d3ccbc;box-shadow:inset 0 2px 3px rgba(0,0,0,.35)}
+html[data-theme="periodico"] .idcard__brand{font-family:var(--f-mast);text-transform:none;font-size:27px;color:var(--paper-ink)}
+html[data-theme="periodico"] .idcard__tag{color:#fff;background:var(--red);border-color:var(--red);border-radius:2px;font-family:var(--f-mono);font-weight:700}
+html[data-theme="periodico"] .idcard__photo img{filter:grayscale(1) contrast(1.15)}
+html[data-theme="periodico"] .idcard__photo::after{background:linear-gradient(180deg,transparent 60%,rgb(22 22 22 / .25))}
+html[data-theme="periodico"] .holo{background:var(--red);mix-blend-mode:normal;opacity:1;box-shadow:0 0 0 3px #fffdf8,0 3px 8px rgba(0,0,0,.25)}
+html[data-theme="periodico"] .holo::before{border-color:rgb(255 255 255 / .6)}
+html[data-theme="periodico"] .holo span{font-family:var(--f-display);font-weight:900;color:#fff;text-shadow:none}
+html[data-theme="periodico"] .idcard__name{font-weight:900;text-transform:none;letter-spacing:-.025em;font-size:33px}
+html[data-theme="periodico"] .idcard__role{color:var(--red);font-family:var(--f-mono);font-weight:700}
+html[data-theme="periodico"] .idcard__meta dd{font-weight:700}
+html[data-theme="periodico"] .stats{border-top:1px solid var(--paper-ink)}
+html[data-theme="periodico"] .stats li + li{border-left:1px solid rgb(22 22 22 / .22)}
+html[data-theme="periodico"] .stats b{font-weight:900;color:var(--paper-ink);letter-spacing:-.025em}
+html[data-theme="periodico"] .stats span{font-family:var(--f-mono);font-size:13px}
+html[data-theme="periodico"] .scrollcue{color:var(--paper-ink)}
+html[data-theme="periodico"] .scrollcue i{background:linear-gradient(var(--red),var(--red)) 0 0/100% 40% no-repeat,rgb(22 22 22 / .2)}
+
+/* tapes: a news ticker */
+html[data-theme="periodico"] .tape{padding:12px 0;box-shadow:none}
+html[data-theme="periodico"] .tape--gold{background:var(--paper-ink);color:#f2eee4;transform:translateY(-94%) rotate(0deg)}
+html[data-theme="periodico"] .tape--olive{background:var(--red);color:#fff;transform:translateY(6%) rotate(0deg)}
+html[data-theme="periodico"] .tape__item{font-family:var(--f-mono);font-weight:700;letter-spacing:.07em;font-size:clamp(14px,1.45vw,20px)}
+html[data-theme="periodico"] .tape__item i{width:.45em;height:.45em;border-radius:50%;transform:none}
+html[data-theme="periodico"] .tape--olive .tape__item i{background:#fff}
+
+/* manifesto: the editorial */
+html[data-theme="periodico"] .manifesto{background:#f8f5ee;border-top:1px solid var(--paper-ink)}
+html[data-theme="periodico"] .manifesto::before{display:none}
+html[data-theme="periodico"] .quote-xl{font-style:italic;font-weight:400;letter-spacing:-.012em;line-height:1.12}
+html[data-theme="periodico"] .quote-xl::before{color:var(--red);font-weight:900;font-style:normal}
+html[data-theme="periodico"] .quote-xl mark{background-image:linear-gradient(rgb(184 17 31 / .2),rgb(184 17 31 / .2))}
+html[data-theme="periodico"] .attrib img{filter:grayscale(1)}
+html[data-theme="periodico"] .mission{background:#fffdf8;border:2px solid var(--paper-ink);border-radius:0;box-shadow:7px 7px 0 var(--paper-ink)}
+html[data-theme="periodico"] .mission p{font-family:var(--f-sans);font-size:clamp(19px,1.6vw,23px)}
+html[data-theme="periodico"] .mission__k{font-weight:700}
+
+/* story */
+html[data-theme="periodico"] .story{border-top:3px double var(--paper-ink)}
+html[data-theme="periodico"] .story__list::before{border-left:1px solid rgb(22 22 22 / .4)}
+html[data-theme="periodico"] .story.is-h .story__list::before{border-top:1px solid rgb(22 22 22 / .4)}
+html[data-theme="periodico"] .chap::before{background:var(--night);border-color:var(--red)}
+html[data-theme="periodico"] .chap__card{background:var(--ol-9);border:1px solid var(--paper-ink);border-radius:2px}
+html[data-theme="periodico"] .chap__when{color:var(--red);font-weight:700}
+html[data-theme="periodico"] .chap h3{font-weight:900;text-transform:none;letter-spacing:-.025em;line-height:1;font-size:clamp(28px,2.3vw,38px)}
+html[data-theme="periodico"] .chap blockquote{font-style:italic}
+html[data-theme="periodico"] .chap__big{-webkit-text-stroke:1.5px rgb(var(--cream-rgb) / .35);font-weight:900}
+html[data-theme="periodico"] .chap--photo img{filter:grayscale(1) contrast(1.1)}
+html[data-theme="periodico"] .chap--night .chap__card,html[data-theme="periodico"] .chap--gold .chap__card{background:#161616;border-color:#161616;color:var(--cream)}
+html[data-theme="periodico"] .chap--night .chap__when,html[data-theme="periodico"] .chap--gold .chap__when{color:#ff5c66}
+html[data-theme="periodico"] .chap--night .chap__big{-webkit-text-stroke-color:rgb(255 92 102 / .45)}
+html[data-theme="periodico"] .chap--gold p,html[data-theme="periodico"] .chap--gold blockquote{color:var(--cream)}
+html[data-theme="periodico"] .chap--gold .chap__big{-webkit-text-stroke-color:rgb(242 238 228 / .4)}
+html[data-theme="periodico"] .chap--paper .chap__card{background:#e9e3d5;border-color:var(--paper-ink)}
+html[data-theme="periodico"] .chap--olive .chap__card{background:var(--red);border-color:var(--red)}
+html[data-theme="periodico"] .chap--olive .chap__when{color:#fff}
+html[data-theme="periodico"] .press-mini span{border-color:rgb(var(--cream-rgb) / .4);color:var(--cream);border-radius:2px}
+html[data-theme="periodico"] .vids-mini li::before{border-left-color:var(--red)}
+html[data-theme="periodico"] .story.is-h .story__progress{background:rgb(22 22 22 / .15)}
+html[data-theme="periodico"] .story.is-h .story__progress i{background:var(--red)}
+
+/* atlas: an infographic */
+html[data-theme="periodico"] .atlas{background:#e9e3d5;border-top:3px double var(--paper-ink)}
+html[data-theme="periodico"] .atlas::before{display:none}
+html[data-theme="periodico"] .atlas__dist b{font-weight:900;color:var(--red)}
+html[data-theme="periodico"] .legend .n{color:var(--red)}
+html[data-theme="periodico"] .legend li:hover,html[data-theme="periodico"] .legend li.is-hl{background:rgb(22 22 22 / .05)}
+html[data-theme="periodico"] .m-line{stroke:var(--red)}
+html[data-theme="periodico"] .m-line--main{filter:none}
+html[data-theme="periodico"] .m-borders{stroke:var(--paper-ink);opacity:.5}
+html[data-theme="periodico"] .m-pt .core{fill:var(--red);stroke:#e9e3d5}
+html[data-theme="periodico"] .m-pt .ring{stroke:var(--red)}
+html[data-theme="periodico"] .m-pt text{stroke:#e9e3d5}
+html[data-theme="periodico"] .m-pt.is-hl text{fill:var(--red)}
+html[data-theme="periodico"] .m-km rect{fill:#e9e3d5;stroke:var(--paper-ink)}
+html[data-theme="periodico"] .m-km text{fill:var(--paper-ink)}
+html[data-theme="periodico"] .m-traveler{fill:var(--paper-ink)}
+html[data-theme="periodico"] .switch{border-radius:2px}
+
+/* investigations: the archive */
+html[data-theme="periodico"] .files{background:var(--night);border-top:3px double var(--paper-ink)}
+html[data-theme="periodico"] .files::before{background:repeating-linear-gradient(90deg,transparent 0 79px,rgb(22 22 22 / .06) 79px 80px)}
+html[data-theme="periodico"] .folder__tab{background:var(--paper-ink);color:#f2eee4;font-family:var(--f-mono);font-weight:700;border-radius:3px 3px 0 0;box-shadow:none}
+html[data-theme="periodico"] .folder__body{background:#dcd5c4;border-radius:2px 4px 4px 4px;box-shadow:0 22px 34px -24px rgba(0,0,0,.45)}
+html[data-theme="periodico"] .folder:hover .folder__body{box-shadow:0 34px 44px -26px rgba(0,0,0,.5)}
+html[data-theme="periodico"] .folder__paper{background-image:repeating-linear-gradient(180deg,transparent 0 29px,rgb(22 22 22 / .07) 29px 30px);border-radius:1px}
+html[data-theme="periodico"] .folder__paper::before{border-left-color:rgb(184 17 31 / .3)}
+html[data-theme="periodico"] .folder h3{font-family:var(--f-display);font-weight:900;letter-spacing:-.015em;font-size:clamp(20px,1.6vw,24px);line-height:1.15}
+html[data-theme="periodico"] .folder__vid{border-radius:2px;background:var(--paper-ink);color:#f2eee4}
+html[data-theme="periodico"] .folder__vid:hover{background:var(--red)}
+html[data-theme="periodico"] .archive{border-top:3px double var(--paper-ink)}
+html[data-theme="periodico"] .archive summary{font-weight:900;text-transform:none;letter-spacing:-.025em}
+html[data-theme="periodico"] .archive summary i{border-radius:2px}
+html[data-theme="periodico"] .archive li a{border-top:1px solid rgb(22 22 22 / .18)}
+html[data-theme="periodico"] .archive li a:hover{background:rgb(184 17 31 / .08)}
+html[data-theme="periodico"] .archive .lg{border-radius:2px}
+
+/* videos: the black page */
+html[data-theme="periodico"] .screen{background:#161616}
+html[data-theme="periodico"] .feature{border-radius:2px}
+html[data-theme="periodico"] .feature img{filter:grayscale(1) contrast(1.12) brightness(.8)}
+html[data-theme="periodico"] .feature:hover img{filter:grayscale(.35) contrast(1.05) brightness(.88)}
+html[data-theme="periodico"] .feature::after{display:none}
+html[data-theme="periodico"] .chip{border-radius:2px;font-family:var(--f-mono);font-weight:700}
+html[data-theme="periodico"] .chip--rec::before{background:#ff3b47}
+html[data-theme="periodico"] .feature__title{font-weight:900;text-transform:none;letter-spacing:-.025em;line-height:1;font-size:clamp(30px,3.8vw,62px)}
+html[data-theme="periodico"] .play{background:var(--red);color:#fff;animation:none}
+html[data-theme="periodico"] .vcard{border-radius:2px}
+html[data-theme="periodico"] .vcard::before{background:var(--red);height:4px}
+html[data-theme="periodico"] .vcard::after{font-weight:900}
+html[data-theme="periodico"] .vcard__t{font-weight:900;text-transform:none;letter-spacing:-.02em;font-size:clamp(22px,1.7vw,27px);line-height:1.08}
+html[data-theme="periodico"] .mini-play{border-radius:2px}
+html[data-theme="periodico"] .street__q li{background:#f2eee4;color:var(--paper-ink);border-radius:1px;font-family:var(--f-display);font-style:italic}
+html[data-theme="periodico"] .street__q li::before{border-radius:2px;background:var(--red);font-style:normal}
+html[data-theme="periodico"] .phone{border-radius:28px;background:linear-gradient(145deg,#2d2d2d,#0e0e0e);box-shadow:0 0 0 1.5px rgb(242 238 228 / .25),0 44px 70px -34px rgba(0,0,0,.95)}
+html[data-theme="periodico"] .phone__screen{border-radius:21px}
+html[data-theme="periodico"] .phone__screen img{filter:grayscale(1) contrast(1.1)}
+html[data-theme="periodico"] .phone__lbl b{font-weight:900;text-transform:none}
+
+/* his case */
+html[data-theme="periodico"] .case{border-top:3px double var(--paper-ink)}
+html[data-theme="periodico"] .case__photo{border-radius:2px}
+html[data-theme="periodico"] .case__photo img{filter:grayscale(1) contrast(1.15) brightness(.95)}
+html[data-theme="periodico"] .case__photo::after{background:linear-gradient(180deg,rgb(22 22 22 / .1),transparent 30%,transparent 55%,rgb(22 22 22 / .85))}
+html[data-theme="periodico"] .case__photo .chip{background:rgb(22 22 22 / .72);color:#f2eee4;border-color:rgb(242 238 228 / .4)}
+html[data-theme="periodico"] .case__watch b{color:#f2eee4;font-weight:900;text-transform:none}
+html[data-theme="periodico"] .case__watch small{color:#f2eee4}
+html[data-theme="periodico"] .case__watch .mini-play{background:var(--red);border-color:var(--red);color:#fff}
+html[data-theme="periodico"] .transcript{border:1px solid var(--paper-ink);border-radius:2px;background:#fffdf8}
+html[data-theme="periodico"] .transcript__head{background:var(--paper-ink);color:#f2eee4;border-bottom:0}
+html[data-theme="periodico"] .transcript__head span:last-child{color:rgb(242 238 228 / .7)}
+html[data-theme="periodico"] .transcript li.hl{color:var(--red);font-weight:600}
+html[data-theme="periodico"] .lawcard{background:#fffdf8;border:1px solid var(--paper-ink);border-radius:2px}
+html[data-theme="periodico"] .saycard{background:var(--ol-8);border-color:var(--paper-ink);border-radius:2px}
+html[data-theme="periodico"] .saycard .lawcard__k{color:var(--red)}
+html[data-theme="periodico"] .press a:hover{background:rgb(184 17 31 / .06)}
+html[data-theme="periodico"] .press__name{font-weight:900;text-transform:none;letter-spacing:-.02em}
+html[data-theme="periodico"] .press time,html[data-theme="periodico"] .press h3{color:var(--red);font-weight:700}
+
+/* classes: the departures board */
+html[data-theme="periodico"] .classes{background:#e4ddcc;color:var(--cream);border-top:3px double var(--paper-ink)}
+html[data-theme="periodico"] .classes::before{background:radial-gradient(rgb(22 22 22 / .12) 1.2px,transparent 1.4px) 0 0/18px 18px}
+html[data-theme="periodico"] .classes .label{color:var(--red)}
+html[data-theme="periodico"] .classes .lede{color:rgb(22 22 22 / .82)}
+html[data-theme="periodico"] .board{border-radius:4px}
+html[data-theme="periodico"] .flap{color:#f2eee4;font-weight:900;border-radius:3px}
+html[data-theme="periodico"] .board__row--en .flap{color:#ff5c66}
+html[data-theme="periodico"] .board__lang,html[data-theme="periodico"] .board__foot{color:rgb(242 238 228 / .6)}
+
+/* game */
+html[data-theme="periodico"] .game{border-top:3px double var(--paper-ink)}
+html[data-theme="periodico"] .game::before{display:none}
+html[data-theme="periodico"] .game__facts b{font-weight:900;color:var(--red)}
+html[data-theme="periodico"] .game__shot{border-radius:2px;box-shadow:0 40px 70px -40px rgba(0,0,0,.55),0 0 0 1px var(--paper-ink)}
+html[data-theme="periodico"] .game__badge{background:var(--red);color:#fff}
+
+/* support: the red box */
+html[data-theme="periodico"] .support{background:var(--red)}
+html[data-theme="periodico"] .support::before{background:repeating-linear-gradient(-45deg,transparent 0 14px,rgb(255 255 255 / .045) 14px 15px)}
+html[data-theme="periodico"] .ticket{background:#fffdf8;color:var(--paper-ink);border-radius:4px;--hole:#b8111f;box-shadow:0 30px 50px -30px rgba(0,0,0,.5)}
+html[data-theme="periodico"] .ticket h3{font-weight:900;text-transform:none;letter-spacing:-.025em}
+html[data-theme="periodico"] .ticket__stub{border-left:2.5px dashed rgb(22 22 22 / .35)}
+html[data-theme="periodico"] .ticket__stub span{color:var(--red);font-family:var(--f-mast);text-transform:none;letter-spacing:.02em;font-size:26px}
+
+/* contact */
+html[data-theme="periodico"] .contact{border-top:3px double var(--paper-ink)}
+html[data-theme="periodico"] .contact__bg{opacity:.3}
+html[data-theme="periodico"] .contact__title{font-weight:900;text-transform:none;letter-spacing:-.03em;line-height:.96;font-size:clamp(44px,6.4vw,110px)}
+html[data-theme="periodico"] .contact__title em{color:var(--red);font-style:italic;font-weight:400}
+html[data-theme="periodico"] .bigbtn{border-radius:2px;background:#fffdf8;border-color:var(--paper-ink)}
+html[data-theme="periodico"] .bigbtn::before{background:var(--paper-ink)}
+html[data-theme="periodico"] .bigbtn:hover{color:#f2eee4;border-color:var(--paper-ink)}
+html[data-theme="periodico"] .bigbtn__ico{border-radius:2px;background:var(--red);color:#fff}
+html[data-theme="periodico"] .bigbtn:hover .bigbtn__ico{background:#f2eee4;color:var(--red)}
+html[data-theme="periodico"] .bigbtn__t b{font-weight:900;letter-spacing:-.01em}
+html[data-theme="periodico"] .socials a{border-radius:2px;border-color:rgb(22 22 22 / .3)}
+html[data-theme="periodico"] .socials a:hover{background:#fffdf8;border-color:var(--paper-ink)}
+html[data-theme="periodico"] .socials .ico{color:var(--red)}
+html[data-theme="periodico"] .socials .count{font-weight:900}
+
+/* footer: the nameplate again */
+html[data-theme="periodico"] .footer{background:#161616}
+html[data-theme="periodico"] .rainbow{height:6px}
+html[data-theme="periodico"] .footer__big{font-family:var(--f-mast);text-transform:none;letter-spacing:0;color:#f2eee4;-webkit-text-stroke:0;font-size:clamp(56px,13.5vw,250px);line-height:1.12}
+html[data-theme="periodico"] .footer__big::after{color:#ff5c66}
+
+/* small things */
+html[data-theme="periodico"] .toast{background:var(--paper-ink);color:#f2eee4;border-radius:2px}
+html[data-theme="periodico"] .toast::before{background:var(--red)}
+html[data-theme="periodico"] .player__close{background:#f2eee4;color:#161616}
+html[data-theme="periodico"] .dz{border-left-color:var(--paper-ink)}
+html[data-theme="periodico"] .dz__title{font-weight:900;text-transform:none;letter-spacing:-.025em}
+html[data-theme="periodico"] .dz__opt,html[data-theme="periodico"] .dz__img,html[data-theme="periodico"] .dz__x{border-radius:2px}
+
+@media (max-width:760px){
+  html[data-theme="periodico"] .hero__title{font-size:15.5vw}
+  html[data-theme="periodico"] .tape--gold{transform:translateY(-96%)}
+}
+html[data-theme="periodico"] .btn--ink{--fg:#f2eee4;--hover:var(--red)}

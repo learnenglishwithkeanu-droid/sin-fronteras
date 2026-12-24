@@ -1,0 +1,295 @@
+/* Sin Fronteras · design "expediente" */
+html[data-theme="expediente"]{
+  --night:#e2cd9f;--ink:#f6eedc;--ol-9:#fbf6ea;--ol-8:#ece0c5;--ol-7:#cdb88a;--ol-6:#a3895a;
+  --olive:#8e2119;--khaki:#9a7b4a;--sage:#6f5d43;
+  --gold:#b3261e;--gold-2:#8e2119;--gold-3:#b3261e;
+  --cream:#2a2118;--paper:#f6eedc;--paper-2:#ece0c5;--manila:#d8bd84;--paper-ink:#2a2118;
+  --brown:#6b4a1f;--red:#b3261e;--red-2:#d03a2f;
+  --shade:#3a2a17;--case:#e2cd9f;--sky:#6b4a1f;--topo:#6b4a1f;
+  --topo-a:.2;--topo-b:.075;--topo-w:1.1;
+  --rainbow:repeating-linear-gradient(-45deg,#b3261e 0 7px,#f6eedc 7px 14px);
+  --line:rgb(42 33 24 / .2);
+  --menu-glow:#d8bd84;--hero-glow-a:#ecdcb6;--hero-glow-b:#d5ba85;
+  --sheet:#fbf6ea;--sheet-2:#fbf6ea;--tab-ink:#4e3c15;--map-dots:#4f361d;--map-hot:#2d1d0e;--screen-bg:#120e0a;
+  --board:#231c15;--flap-a:#352b21;--flap-b:#2b231b;--flap-line:#140f0b;
+  --f-display:"Special Elite","Courier New",monospace;
+  --f-serif:"Courier Prime","Courier New",monospace;
+  --f-sans:"Courier Prime","Courier New",monospace;
+  --f-mono:"Courier Prime","Courier New",monospace;
+--gold-rgb:179 38 30;--cream-rgb:42 33 24;--paper-ink-rgb:42 33 24;--ink-rgb:246 238 220;--night-rgb:226 205 159;--sage-rgb:111 93 67;--brown-rgb:107 74 31;--olive-rgb:142 33 25;--shade-rgb:58 42 23;--case-rgb:226 205 159;--sky-rgb:107 74 31;--topo-rgb:107 74 31;}
+/* Expediente: Cody's case as a file on a desk. Manila, typewriter, red stamps, a cork board with red string. */
+@font-face{font-family:"Special Elite";src:url(../fonts/special-elite-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Courier Prime";src:url(../fonts/courier-prime-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Courier Prime";src:url(../fonts/courier-prime-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Courier Prime";src:url(../fonts/courier-prime-latin-700-normal.woff2) format("woff2");font-weight:500 800;font-display:swap}
+
+/* the dark desk, the red stamp, and paper put back on top of them */
+html[data-theme="expediente"] .files,html[data-theme="expediente"] .screen,html[data-theme="expediente"] .game,html[data-theme="expediente"] .footer,html[data-theme="expediente"] .chap--night .chap__card{
+  --night:#2b231b;--night-rgb:43 35 27;--ink:#2b231b;--ink-rgb:43 35 27;--ol-9:#372d23;--ol-8:#43372b;--ol-7:#57483a;--ol-6:#74634f;
+  --cream:#f0e4c9;--cream-rgb:240 228 201;--gold:#e2cd9f;--gold-rgb:226 205 159;--gold-2:#f3e2bb;--sage:#bba887;--sage-rgb:187 168 135;
+  --line:rgb(240 228 201 / .15);color:var(--cream)}
+html[data-theme="expediente"] .support,html[data-theme="expediente"] .chap--gold .chap__card{
+  --cream:#fbf1dc;--cream-rgb:251 241 220;--gold:#fbf1dc;--gold-rgb:251 241 220;--gold-2:#fbf1dc;--ink:#8e2119;--ink-rgb:142 33 25;
+  --sage:#f3c9bf;--sage-rgb:243 201 191;--olive:#8e2119;--line:rgb(251 241 220 / .26);color:var(--cream)}
+html[data-theme="expediente"] .ticket,html[data-theme="expediente"] .vcard,html[data-theme="expediente"] .atlas__text{
+  --night:#e2cd9f;--ink:#f6eedc;--ink-rgb:246 238 220;--cream:#2a2118;--cream-rgb:42 33 24;--gold:#b3261e;--gold-rgb:179 38 30;--gold-2:#8e2119;
+  --sage:#6f5d43;--sage-rgb:111 93 67;--ol-9:#fbf6ea;--ol-8:#ece0c5;--ol-7:#cdb88a;--line:rgb(42 33 24 / .2);color:var(--cream)}
+
+/* type */
+html[data-theme="expediente"] body{font-size:16.5px;line-height:1.62}
+html[data-theme="expediente"] body::after{opacity:.09}
+html[data-theme="expediente"] ::selection{background:var(--red);color:#fff}
+html[data-theme="expediente"] .h-display{letter-spacing:.01em;line-height:1.02;font-size:clamp(36px,4.8vw,76px)}
+html[data-theme="expediente"] .label{font-weight:700;letter-spacing:.16em}
+html[data-theme="expediente"] .label b{border-radius:2px;border-width:1.5px}
+html[data-theme="expediente"] .lede{font-size:clamp(16.5px,1.3vw,19px)}
+html[data-theme="expediente"] .btn{border-radius:4px;font-family:var(--f-mono);font-weight:700;font-size:15px;letter-spacing:.03em;--hover:var(--paper-ink)}
+html[data-theme="expediente"] .btn:hover{box-shadow:0 10px 22px -12px rgba(42,33,24,.6);color:#f6eedc}
+html[data-theme="expediente"] .btn--ink{--fg:#f6eedc;--hover:var(--red)}
+html[data-theme="expediente"] .btn--line{border-color:rgb(var(--cream-rgb) / .5)}
+html[data-theme="expediente"] .stamp{font-family:var(--f-display)}
+
+/* nav */
+html[data-theme="expediente"] .nav.is-solid{background:rgb(226 205 159 / .96);border-bottom:1px solid rgb(42 33 24 / .35);-webkit-backdrop-filter:none;backdrop-filter:none}
+html[data-theme="expediente"] .brand img{filter:sepia(.35) saturate(.85);box-shadow:0 0 0 2px var(--night),0 0 0 3.5px rgb(42 33 24 / .7)}
+html[data-theme="expediente"] .brand__big{color:var(--paper-ink);font-size:21px;letter-spacing:.02em}
+html[data-theme="expediente"] .brand__small{color:var(--red)}
+html[data-theme="expediente"] .nav__links a{font-size:14px;font-weight:700;color:rgb(42 33 24 / .78)}
+html[data-theme="expediente"] .nav__links a:hover{background:rgb(42 33 24 / .07)}
+html[data-theme="expediente"] .nav__links a.is-active{color:var(--red)}
+html[data-theme="expediente"] .nav__links a.is-active::after{background:var(--red)}
+html[data-theme="expediente"] .lang,html[data-theme="expediente"] .dz-btn,html[data-theme="expediente"] .burger{border-color:rgb(42 33 24 / .45);border-radius:4px}
+html[data-theme="expediente"] .lang button{border-radius:3px;font-weight:700}
+html[data-theme="expediente"] .menu ol a{letter-spacing:.01em;font-size:clamp(32px,8.6vw,56px)}
+html[data-theme="expediente"] .menu li{border-bottom:1px dashed rgb(42 33 24 / .3)}
+html[data-theme="expediente"] .menu ol a small{color:var(--red)}
+html[data-theme="expediente"] .menu__dz,html[data-theme="expediente"] .menu__soc a{border-radius:4px}
+
+/* hero: the front of the file */
+html[data-theme="expediente"] .hero{background:radial-gradient(42% 36% at 82% 18%,rgb(107 74 31 / .13),transparent 70%),radial-gradient(38% 40% at 12% 88%,rgb(107 74 31 / .12),transparent 70%),var(--night)}
+html[data-theme="expediente"] .hero__vignette{background:radial-gradient(120% 90% at 50% 40%,transparent 58%,rgb(58 42 23 / .3) 100%)}
+html[data-theme="expediente"] .hero__border .bl{stroke:var(--red);opacity:.5}
+html[data-theme="expediente"] .hero__border text{fill:var(--paper-ink);opacity:.55}
+html[data-theme="expediente"] .hero__meta{color:var(--paper-ink);font-weight:700}
+html[data-theme="expediente"] .hero__meta span:first-child::before{background:var(--red);box-shadow:0 0 0 4px rgb(179 38 30 / .18)}
+html[data-theme="expediente"] .eyebrow{color:var(--red);font-family:var(--f-mono)}
+html[data-theme="expediente"] .hero__title{position:relative}
+html[data-theme="expediente"] .hero__title::after{content:"CONFIDENCIAL";content:"CONFIDENCIAL" / "";position:absolute;left:39%;top:9%;font-family:var(--f-display);font-size:clamp(18px,2.2vw,32px);line-height:1;letter-spacing:.06em;color:var(--red);border:3px solid currentColor;border-radius:6px;padding:.22em .45em .12em;transform:rotate(-9deg);opacity:.72;-webkit-mask-image:var(--grunge);mask-image:var(--grunge);-webkit-mask-size:150px;mask-size:150px;pointer-events:none}
+html[data-theme="expediente"][data-lang="en"] .hero__title::after{content:"CONFIDENTIAL";content:"CONFIDENTIAL" / ""}
+html[data-theme="expediente"] .hero__title{font-size:clamp(58px,min(9.4vw,16vh),150px);line-height:.98;letter-spacing:-.01em;color:var(--paper-ink)}
+html[data-theme="expediente"] .hero__title .hollow{color:var(--red);-webkit-text-stroke:0;-webkit-mask-image:var(--grunge);mask-image:var(--grunge);-webkit-mask-size:240px;mask-size:240px}
+html[data-theme="expediente"] .hero__lead{color:rgb(42 33 24 / .88)}
+html[data-theme="expediente"] .strap{background:linear-gradient(90deg,#5c3f1b,#7d5a2c 48%,#5c3f1b)}
+html[data-theme="expediente"] .strap::before,html[data-theme="expediente"] .strap::after{background:repeating-linear-gradient(transparent 0 6px,rgb(246 238 220 / .55) 6px 10px)}
+html[data-theme="expediente"] .strap span{color:rgb(246 238 220 / .9)}
+html[data-theme="expediente"] .idcard{background-color:#fbf6ea;background-image:linear-gradient(transparent 0 calc(100% - 1px),rgb(31 63 115 / .1) 0);color:var(--paper-ink);border-radius:4px;box-shadow:0 30px 55px -26px rgba(42,33,24,.6),0 0 0 1px rgb(42 33 24 / .15)}
+html[data-theme="expediente"] .idcard::before{background:repeating-linear-gradient(180deg,transparent 0 23px,rgb(31 63 115 / .09) 23px 24px)}
+html[data-theme="expediente"] .idcard__slot{background:#cdb88a;box-shadow:inset 0 2px 3px rgba(0,0,0,.35)}
+html[data-theme="expediente"] .idcard__head{border-bottom:2px solid rgb(179 38 30 / .45)}
+html[data-theme="expediente"] .idcard__brand{color:var(--paper-ink);font-size:22px}
+html[data-theme="expediente"] .idcard__tag{color:var(--red);border-radius:3px;font-family:var(--f-mono);font-weight:700}
+html[data-theme="expediente"] .idcard__bar{display:none}
+html[data-theme="expediente"] .idcard__photo{margin:10px 14px 0;border:6px solid #fff;box-shadow:0 4px 10px rgba(0,0,0,.18);transform:rotate(-1.2deg)}
+html[data-theme="expediente"] .idcard__photo img{filter:sepia(.5) grayscale(.35) contrast(1.08)}
+html[data-theme="expediente"] .holo{background:transparent;mix-blend-mode:multiply;opacity:.85;box-shadow:inset 0 0 0 3px var(--red);transform:rotate(-14deg);-webkit-mask-image:var(--grunge);mask-image:var(--grunge);-webkit-mask-size:120px;mask-size:120px}
+html[data-theme="expediente"] .holo::before{border:1.5px solid var(--red)}
+html[data-theme="expediente"] .holo span{color:var(--red);font-family:var(--f-display);text-shadow:none}
+html[data-theme="expediente"] .idcard__name{font-size:29px;letter-spacing:.01em}
+html[data-theme="expediente"] .idcard__role{color:var(--red);font-weight:700}
+html[data-theme="expediente"] .idcard__meta dd{font-weight:700}
+html[data-theme="expediente"] .stats{border-top:1.5px dashed rgb(42 33 24 / .45)}
+html[data-theme="expediente"] .stats li + li{border-left:1.5px dashed rgb(42 33 24 / .3)}
+html[data-theme="expediente"] .stats b{font-family:var(--f-display);color:var(--paper-ink)}
+html[data-theme="expediente"] .scrollcue{color:var(--paper-ink)}
+html[data-theme="expediente"] .scrollcue i{background:linear-gradient(var(--red),var(--red)) 0 0/100% 40% no-repeat,rgb(42 33 24 / .2)}
+
+/* tapes: red evidence tape */
+html[data-theme="expediente"] .tape{box-shadow:0 14px 26px -16px rgba(42,33,24,.6)}
+html[data-theme="expediente"] .tape--gold{background:var(--red);color:#f6eedc}
+html[data-theme="expediente"] .tape--olive{background:#2a2118;color:#e2cd9f}
+html[data-theme="expediente"] .tape--olive .tape__item i{background:var(--red)}
+html[data-theme="expediente"] .tape__item{letter-spacing:.04em;font-size:clamp(19px,2.2vw,32px)}
+html[data-theme="expediente"] .tape__item i{transform:none}
+
+/* manifesto: a typed statement */
+html[data-theme="expediente"] .manifesto{background-color:#f6eedc;background-image:repeating-linear-gradient(180deg,transparent 0 33px,rgb(31 63 115 / .07) 33px 34px)}
+html[data-theme="expediente"] .manifesto::before{display:none}
+html[data-theme="expediente"] .quote-xl{font-family:var(--f-display);font-style:normal;font-size:clamp(26px,3.3vw,50px);line-height:1.24;letter-spacing:0}
+html[data-theme="expediente"] .quote-xl::before{color:var(--red)}
+html[data-theme="expediente"] .quote-xl mark{background-image:linear-gradient(rgb(179 38 30 / .85),rgb(179 38 30 / .85));background-position:0 96%;background-size:0% .09em}
+html[data-theme="expediente"] .quote-xl mark.on{background-size:100% .09em}
+html[data-theme="expediente"] .attrib img{filter:sepia(.4) grayscale(.3)}
+html[data-theme="expediente"] .mission{background-color:#fbf6ea;background-image:linear-gradient(transparent 0 52px,rgb(179 38 30 / .4) 52px 54px,transparent 0),repeating-linear-gradient(180deg,transparent 0 29px,rgb(31 63 115 / .1) 29px 30px);border:0;border-radius:3px;box-shadow:0 18px 30px -18px rgba(42,33,24,.55);transform:rotate(1.2deg)}
+html[data-theme="expediente"] .mission p{font-size:clamp(18px,1.5vw,21px);line-height:1.45}
+html[data-theme="expediente"] .mission__k{font-weight:700}
+
+/* story: index cards pinned to the folder */
+html[data-theme="expediente"] .story__list::before{border-left:2px dashed rgb(179 38 30 / .45)}
+html[data-theme="expediente"] .story.is-h .story__list::before{border-top:2px dashed rgb(179 38 30 / .45)}
+html[data-theme="expediente"] .chap::before{background:radial-gradient(circle at 35% 32%,#ff9a8a,#b3261e 58%,#7a140e);border:0;box-shadow:0 3px 4px rgba(42,33,24,.4)}
+html[data-theme="expediente"] .chap__card{background-color:#fbf6ea;background-image:repeating-linear-gradient(180deg,transparent 0 27px,rgb(31 63 115 / .08) 27px 28px);border:0;border-radius:3px;box-shadow:0 16px 26px -18px rgba(42,33,24,.6),0 0 0 1px rgb(42 33 24 / .08);transform:rotate(-.7deg)}
+html[data-theme="expediente"] .chap:nth-child(even) .chap__card{transform:rotate(.6deg)}
+html[data-theme="expediente"] .chap__card::after{content:"";position:absolute;top:-6px;left:50%;width:96px;height:26px;margin-left:-48px;background:rgb(255 250 230 / .55);box-shadow:0 1px 2px rgba(42,33,24,.18);transform:rotate(-2.5deg);pointer-events:none}
+html[data-theme="expediente"] .chap__when{color:var(--red);font-weight:700}
+html[data-theme="expediente"] .chap h3{letter-spacing:.01em;font-size:clamp(25px,2.1vw,33px);line-height:1.04}
+html[data-theme="expediente"] .chap__big{-webkit-text-stroke:1.5px rgb(var(--cream-rgb) / .3)}
+html[data-theme="expediente"] .chap--photo img{filter:sepia(.45) grayscale(.3) contrast(1.05)}
+html[data-theme="expediente"] .chap--night .chap__card{background:#2b231b;color:var(--cream)}
+html[data-theme="expediente"] .chap--night .chap__when{color:#ef7a6c}
+html[data-theme="expediente"] .chap--paper .chap__card{background:#f2e7cf}
+html[data-theme="expediente"] .chap--gold .chap__card{background:#b3261e;color:var(--cream)}
+html[data-theme="expediente"] .chap--gold .chap__when{color:#ffd9cf}
+html[data-theme="expediente"] .chap--gold p,html[data-theme="expediente"] .chap--gold blockquote{color:var(--cream)}
+html[data-theme="expediente"] .chap--gold .chap__big{-webkit-text-stroke-color:rgb(251 241 220 / .4)}
+html[data-theme="expediente"] .chap--olive .chap__card{background:#d8bd84}
+html[data-theme="expediente"] .chap--olive .chap__when{color:var(--red)}
+html[data-theme="expediente"] .press-mini span{border-color:rgb(var(--cream-rgb) / .4);color:var(--cream);border-radius:3px}
+html[data-theme="expediente"] .vids-mini li::before{border-left-color:var(--red)}
+html[data-theme="expediente"] .story.is-h .story__progress{background:rgb(42 33 24 / .15)}
+html[data-theme="expediente"] .story.is-h .story__progress i{background:var(--red)}
+
+/* atlas: the cork board with red string */
+html[data-theme="expediente"] .atlas{background-color:#a8845a;background-image:radial-gradient(rgb(60 38 16 / .24) 1px,transparent 1.7px),radial-gradient(rgb(255 238 205 / .13) 1px,transparent 1.7px);background-size:7px 7px,11px 11px;background-position:0 0,3px 5px}
+html[data-theme="expediente"] .atlas::before{background:radial-gradient(90% 80% at 50% 50%,transparent 55%,rgb(42 26 10 / .38))}
+html[data-theme="expediente"] .atlas__text{position:relative;align-self:start;padding:clamp(26px,3vw,42px);background:#fbf6ea;border-radius:3px;box-shadow:0 26px 40px -24px rgba(30,18,6,.7);transform:rotate(-.8deg)}
+html[data-theme="expediente"] .atlas__text::before{content:"";position:absolute;left:50%;top:-9px;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:radial-gradient(circle at 35% 32%,#ff9a8a,#b3261e 58%,#7a140e);box-shadow:0 4px 5px rgba(30,18,6,.45)}
+html[data-theme="expediente"] .atlas__dist b{font-family:var(--f-display);color:var(--red)}
+html[data-theme="expediente"] .legend .n{color:var(--red)}
+html[data-theme="expediente"] .m-dots{stroke:#4a321b;opacity:.55}
+html[data-theme="expediente"] .m-hot{stroke:#2a1a0b;opacity:.7}
+html[data-theme="expediente"] .m-grat{stroke:rgb(42 26 10 / .3)}
+html[data-theme="expediente"] .m-gratlbl{fill:rgb(42 26 10 / .65)}
+html[data-theme="expediente"] .m-borders{stroke:#2a1a0b;opacity:.45}
+html[data-theme="expediente"] .m-line{stroke:#c3311f;stroke-width:2}
+html[data-theme="expediente"] .m-line--main{stroke-width:2.7;filter:drop-shadow(0 2px 1px rgba(30,18,6,.45))}
+html[data-theme="expediente"] .m-pt .core{fill:#c3311f;stroke:#fbf6ea;stroke-width:2.2}
+html[data-theme="expediente"] .m-pt .ring{stroke:#c3311f}
+html[data-theme="expediente"] .m-pt text{fill:#2a2118;stroke:#fbf6ea;stroke-width:5px}
+html[data-theme="expediente"] .m-pt.is-hl text{fill:var(--red)}
+html[data-theme="expediente"] .m-pt .lead{stroke:rgb(42 26 10 / .55)}
+html[data-theme="expediente"] .m-km rect{fill:#fbf6ea;stroke:#2a2118}
+html[data-theme="expediente"] .m-km text{fill:#2a2118}
+html[data-theme="expediente"] .m-traveler{fill:#fbf6ea}
+html[data-theme="expediente"] .atlas__credit{color:rgb(42 26 10 / .75)}
+
+/* investigations: manila folders on the dark desk */
+html[data-theme="expediente"] .files{background-color:#2b231b;background-image:repeating-linear-gradient(91deg,rgb(0 0 0 / .07) 0 1px,transparent 1px 9px),linear-gradient(180deg,rgb(255 236 200 / .035),transparent 40%)}
+html[data-theme="expediente"] .files::before{display:none}
+html[data-theme="expediente"] .files .label{color:#ef7a6c}
+html[data-theme="expediente"] .files .lede{color:rgb(240 228 201 / .78)}
+html[data-theme="expediente"] .files .btn--ink{--bg:var(--gold);--fg:#2b231b;--hover:#f6eedc}
+html[data-theme="expediente"] .files .btn--ink:hover{color:#2b231b}
+html[data-theme="expediente"] .files .btn--inkline{--fg:var(--cream);--hover:var(--gold);border-color:rgb(240 228 201 / .45)}
+html[data-theme="expediente"] .files .btn--inkline:hover{color:#2b231b;border-color:var(--gold)}
+html[data-theme="expediente"] .folder__tab{font-family:var(--f-mono);font-weight:700}
+html[data-theme="expediente"] .folder h3{font-weight:700}
+html[data-theme="expediente"] .folder__vid{background:#2a2118;color:#f6eedc;border-radius:4px}
+html[data-theme="expediente"] .archive{border-top-color:rgb(240 228 201 / .45)}
+html[data-theme="expediente"] .archive summary i{border-color:var(--cream)}
+html[data-theme="expediente"] .archive summary i::before,html[data-theme="expediente"] .archive summary i::after{background:var(--cream)}
+html[data-theme="expediente"] .archive[open] summary i,html[data-theme="expediente"] .archive summary:hover i{background:var(--cream)}
+html[data-theme="expediente"] .archive[open] summary i::before,html[data-theme="expediente"] .archive[open] summary i::after,html[data-theme="expediente"] .archive summary:hover i::before,html[data-theme="expediente"] .archive summary:hover i::after{background:#2b231b}
+html[data-theme="expediente"] .archive li a{border-top-color:rgb(240 228 201 / .14)}
+html[data-theme="expediente"] .archive li a:hover{background:rgb(226 205 159 / .1)}
+html[data-theme="expediente"] .archive time{color:rgb(240 228 201 / .6)}
+html[data-theme="expediente"] .archive .lg{border-color:rgb(240 228 201 / .35)}
+
+/* videos: the evidence room */
+html[data-theme="expediente"] .screen{background:#241d16}
+html[data-theme="expediente"] .feature{border-radius:4px}
+html[data-theme="expediente"] .feature img{filter:sepia(.45) grayscale(.35) contrast(1.08) brightness(.8)}
+html[data-theme="expediente"] .feature:hover img{filter:sepia(.2) grayscale(.1) contrast(1.04) brightness(.88)}
+html[data-theme="expediente"] .feature::after{display:none}
+html[data-theme="expediente"] .chip{border-radius:3px;font-family:var(--f-mono);font-weight:700;background:rgb(43 35 27 / .75);border-color:rgb(226 205 159 / .45);color:#f3e2bb}
+html[data-theme="expediente"] .feature__title{font-size:clamp(28px,3.4vw,54px);line-height:1.04}
+html[data-theme="expediente"] .play{background:var(--red);color:#f6eedc;animation:none;box-shadow:0 10px 24px -10px rgba(0,0,0,.7)}
+html[data-theme="expediente"] .vcard{background:#e9d9b4;border:0;border-radius:6px;box-shadow:0 22px 34px -22px rgba(0,0,0,.75)}
+html[data-theme="expediente"] .vcard::before{inset:16px 16px auto auto;width:16px;height:16px;border-radius:50%;background:#241d16;box-shadow:inset 0 1px 2px rgba(0,0,0,.6),0 0 0 4px #cdb07a}
+html[data-theme="expediente"] .vcard::after{-webkit-text-stroke-color:rgb(42 33 24 / .14)}
+html[data-theme="expediente"] .vcard:hover{background:#f0e2c0;transform:translateY(-8px) rotate(-1deg)}
+html[data-theme="expediente"] .vcard:hover::after{-webkit-text-stroke-color:rgb(42 33 24 / .28)}
+html[data-theme="expediente"] .vcard__t{font-size:clamp(22px,1.8vw,28px);line-height:1.05}
+html[data-theme="expediente"] .mini-play{border-color:var(--red);color:var(--red)}
+html[data-theme="expediente"] .vcard:hover .mini-play{background:var(--red);color:#f6eedc}
+html[data-theme="expediente"] .street__q li{border-radius:3px;background-color:#fbf6ea;background-image:linear-gradient(transparent 0 calc(100% - 2px),rgb(179 38 30 / .35) 0)}
+html[data-theme="expediente"] .phone__lbl b{letter-spacing:.01em}
+
+/* his case: the transcript */
+html[data-theme="expediente"] .case__photo{border-radius:4px;box-shadow:0 0 0 8px #fbf6ea,0 24px 44px -20px rgba(42,33,24,.55);transform:rotate(-1deg)}
+html[data-theme="expediente"] .case__photo img{filter:sepia(.45) grayscale(.5) contrast(1.12)}
+html[data-theme="expediente"] .case__photo::after{background:linear-gradient(180deg,transparent 45%,rgb(26 20 14 / .85))}
+html[data-theme="expediente"] .case__photo .chip{background:rgb(26 20 14 / .7)}
+html[data-theme="expediente"] .case__watch b{color:#f6eedc}
+html[data-theme="expediente"] .case__watch small{color:#e2cd9f}
+html[data-theme="expediente"] .case__watch .mini-play{background:var(--red);border-color:var(--red);color:#f6eedc}
+html[data-theme="expediente"] .transcript{background:#fbf6ea;border:0;border-radius:3px;box-shadow:0 22px 36px -22px rgba(42,33,24,.55),0 0 0 1px rgb(42 33 24 / .1)}
+html[data-theme="expediente"] .transcript__head{background:transparent;color:var(--red);border-bottom:2px solid var(--paper-ink)}
+html[data-theme="expediente"] .transcript__head span:last-child{color:rgb(42 33 24 / .6)}
+html[data-theme="expediente"] .transcript li{color:rgb(42 33 24 / .9)}
+html[data-theme="expediente"] .transcript li::before{color:rgb(42 33 24 / .45)}
+html[data-theme="expediente"] .transcript li.hl{color:var(--red);font-weight:700;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:.2em}
+html[data-theme="expediente"] .lawcard{background:#fbf6ea;border-radius:3px;box-shadow:0 16px 28px -18px rgba(42,33,24,.5)}
+html[data-theme="expediente"] .lawcard blockquote{font-family:var(--f-display);font-size:clamp(18px,1.4vw,21px)}
+html[data-theme="expediente"] .saycard{background:#ece0c5;border:0;border-radius:3px;box-shadow:0 16px 28px -18px rgba(42,33,24,.5)}
+html[data-theme="expediente"] .saycard .lawcard__k{color:var(--red)}
+html[data-theme="expediente"] .press a:hover{background:rgb(42 33 24 / .06)}
+html[data-theme="expediente"] .press__name{letter-spacing:.01em}
+html[data-theme="expediente"] .press time,html[data-theme="expediente"] .press h3{color:var(--red);font-weight:700}
+
+/* classes */
+html[data-theme="expediente"] .classes{background:#d6bb84;color:var(--cream)}
+html[data-theme="expediente"] .classes::before{background:radial-gradient(rgb(42 33 24 / .14) 1.2px,transparent 1.4px) 0 0/18px 18px}
+html[data-theme="expediente"] .classes .label{color:var(--red)}
+html[data-theme="expediente"] .classes .lede{color:rgb(42 33 24 / .82)}
+html[data-theme="expediente"] .board{border-radius:6px}
+html[data-theme="expediente"] .flap{color:#f6eedc;border-radius:4px}
+html[data-theme="expediente"] .board__row--en .flap{color:#ef7a6c}
+html[data-theme="expediente"] .board__lang,html[data-theme="expediente"] .board__foot{color:rgb(240 228 201 / .55)}
+
+/* game */
+html[data-theme="expediente"] .game{background-color:#2b231b;background-image:repeating-linear-gradient(91deg,rgb(0 0 0 / .07) 0 1px,transparent 1px 9px)}
+html[data-theme="expediente"] .game::before{display:none}
+html[data-theme="expediente"] .game__facts b{font-family:var(--f-display)}
+html[data-theme="expediente"] .game__shot{border-radius:4px;box-shadow:0 0 0 8px #fbf6ea,0 40px 60px -30px rgba(0,0,0,.8)}
+html[data-theme="expediente"] .game__badge{background:var(--red);color:#f6eedc}
+
+/* support: the stamp-red receipts */
+html[data-theme="expediente"] .support{background:#8e2119}
+html[data-theme="expediente"] .support::before{background:repeating-linear-gradient(-45deg,transparent 0 16px,rgb(255 240 220 / .045) 16px 17px)}
+html[data-theme="expediente"] .support .label{color:#ffd9cf}
+html[data-theme="expediente"] .ticket{background:#fbf6ea;border-radius:4px;--hole:#8e2119;box-shadow:0 30px 50px -30px rgba(0,0,0,.55)}
+html[data-theme="expediente"] .ticket__stub span{color:var(--red);font-family:var(--f-display)}
+html[data-theme="expediente"] .ticket h3{letter-spacing:.01em}
+
+/* contact */
+html[data-theme="expediente"] .contact__bg{opacity:.35}
+html[data-theme="expediente"] .contact__title{letter-spacing:.005em;line-height:1;font-size:clamp(38px,5.8vw,96px)}
+html[data-theme="expediente"] .contact__title em{color:var(--red)}
+html[data-theme="expediente"] .bigbtn{background:#fbf6ea;border-color:rgb(42 33 24 / .22);border-radius:4px;box-shadow:0 16px 28px -20px rgba(42,33,24,.5)}
+html[data-theme="expediente"] .bigbtn:hover{color:#f6eedc}
+html[data-theme="expediente"] .bigbtn:hover .bigbtn__ico{background:#f6eedc;color:var(--red)}
+html[data-theme="expediente"] .socials a{border-radius:4px;background:rgb(251 246 234 / .55);border-color:rgb(42 33 24 / .2)}
+html[data-theme="expediente"] .socials a:hover{background:#fbf6ea;border-color:rgb(42 33 24 / .4)}
+html[data-theme="expediente"] .socials .ico{color:var(--red)}
+html[data-theme="expediente"] .socials .count{font-family:var(--f-display)}
+
+/* footer */
+html[data-theme="expediente"] .footer{background:#211a14}
+html[data-theme="expediente"] .footer__big{-webkit-text-stroke:1.5px rgb(226 205 159 / .35);letter-spacing:0}
+
+/* small things */
+html[data-theme="expediente"] .toast{background:var(--paper-ink);color:#f6eedc;border-radius:4px}
+html[data-theme="expediente"] .toast::before{background:var(--red)}
+html[data-theme="expediente"] .player__close{background:#f6eedc;color:#2a2118}
+html[data-theme="expediente"] .dz__opt,html[data-theme="expediente"] .dz__img{border-radius:6px}
+
+@media (max-width:960px){
+}
+@media (max-width:760px){
+  html[data-theme="expediente"] .hero__title{font-size:14.8vw}
+  html[data-theme="expediente"] .hero__title::after{font-size:16px;left:44%;top:7%}
+  html[data-theme="expediente"] .atlas__text{transform:none}
+}
+html[data-theme="expediente"] .folder__paper{color:var(--paper-ink)}
+html[data-theme="expediente"] .footer__big{font-size:clamp(40px,8.6vw,150px);line-height:1.05}
+html[data-theme="expediente"] .atlas .h-display{font-size:clamp(32px,3.5vw,54px)}
